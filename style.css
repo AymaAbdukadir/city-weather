@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ff407cf5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px 15px 50px;
+  position: sticky;
+  top: 0;
+  margin-bottom: 100px;
+  z-index: 20000;
+}
+
+.header .logo {
+  font-size: 2.4em;
+  color: #efeeea;
+}
+
+.header .logo span {
+  color: #000000;
+}
+
+.header .icons {
+  font-size: 1.6em;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #fff; /* changed menu icons to white */
+}
+
+/* Main Section */
+.main {
+  width: 95%;
+  height: 50vh;
+  margin: auto;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main .content {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5em;
+}
+
+.main h1 {
+  width: 100%;
+  color: #fff;
+  text-align: center;
+  font-size: 3.2em;
+  word-spacing: 5px;
+  margin-bottom: 20px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.main .search-city {
+  width: 70%;
+  margin: auto;
+  position: relative;
+}
+
+.main .search-city input {
+  height: 45px;
+  border-radius: 30px;
+  width: 100%;
+  padding: 10px 20px;
+  outline: none;
+  border: none;
+  font-size: 1em;
+}
+
+.main .search-city i {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #ff6b81;
+}
+
+/* Weather Cards */
+.weather-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+}
+
+.weather-info .box {
+  background-color: #fff; /* make weather box white */
+  color: #333;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-info .box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.25);
+}
+
+.weather-info .box .innerbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.weather-info .box .innerbox i {
+  font-size: 3rem;
+  color: #ff6b81;
+  background-color: #ffe8e8;
+  padding: 15px;
+  border-radius: 50%;
+}
+
+.weather-info .box .T-Weather h2 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.weather-info .box .T-Weather h4 {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.weather-info .box .btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.weather-info .box .btns button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.weather-info .box .btns button:hover {
+  opacity: 0.9;
+}
+
+.weather-info .box .btns .visibility-btn {
+  background-color: #ff6b81;
+  color: #fff;
+}
+
+.weather-info .box .btns .humadity-btn {
+  background-color: #6bc1ff;
+  color: #fff;
+}
+
+.weather-info .box .btns .presseure_btn {
+  background-color: #ffbe6b;
+  color: #fff;
+}
+
+/* Custom Alert */
+.alert-box {
+  width: 400px;
+  background-color: #efeeea;
+  padding: 30px;
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 10px;
+  display: none;
+}
+
+.alert-box .alert-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.alert-box .alert-content .ok-btn {
+  padding: 5px 10px;
+  background-color: #ff407cf5;
+  color: #efeeea;
+  text-align: center;
+  font-size: 1.3em;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Media Query */
+@media screen and (max-width: 480px) {
+  .main {
+    height: 40vh;
+  }
+  .weather-info .box {
+    width: 100%;
+  }
+
+  .header {
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+
+  .main .content {
+    width: 100%;
+  }
+
+  .main .content h1 {
+    font-size: 2em;
+  }
+}
+
+.dark-theme {
+  background-color: #121212;
+}
